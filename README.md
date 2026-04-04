@@ -1,114 +1,148 @@
+<!-- BANNER / HEADER -->
+
 <h1 align="center">Thúlio Xavier</h1>
 
 <p align="center">
-Founder • Software Engineer • API Architect
+Founder • Software Engineer • API & Platform Architect
 </p>
 
 <p align="center">
-Building scalable SaaS products, APIs and developer tools.
+Building SaaS platforms, APIs and developer tools.
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/th%C3%BAlio-xavier-milhomens-8aa874219/">LinkedIn</a> •
+<a href="https://api.whatsapp.com/send?phone=5562996753127">Contact</a>
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-Software engineer and founder focused on building scalable systems, developer platforms and SaaS products.
+Software engineer and founder focused on backend architecture, distributed systems and SaaS platforms.
 
-Currently working on:
+Currently building and maintaining digital products and developer tools.
 
-- **Founder of Olhy** — SaaS platform for digital restaurant menus
-- **Founder of Exiby** — Technology company building digital products and solutions
-- **Creator of tiny-tunnel-api** — Lightweight tunneling API to expose local services to the internet
+### Main Interests
 
-My main interests are:
-
-- Backend architecture
-- API platforms
-- Distributed systems
-- SaaS development
-- Developer tools
+* API architecture
+* SaaS platforms
+* Developer infrastructure
+* Distributed systems
+* Backend engineering
 
 ---
 
-## 🧩 Products
+# 🧩 Products
 
-| Product | Description |
-|--------|-------------|
-| **Olhy** | SaaS platform for digital restaurant menus |
-| **Exiby** | Technology company focused on building digital products |
-| **tiny-tunnel-api** | Open source tunneling API for exposing local services |
-
----
-
-## 🧠 Tech Stack
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40"/>
-
-</div>
+| Product             | Description                                                |
+| ------------------- | ---------------------------------------------------------- |
+| **Olhy**            | SaaS platform for digital restaurant menus                 |
+| **Exiby**           | Technology company focused on building digital products    |
+| **tiny-tunnel-api** | Lightweight API tunneling service to expose local services |
 
 ---
 
-## 📊 GitHub Stats
+# 🧠 Tech Stack
 
-<div align="center">
+### Backend
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=thulioxavier&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+TypeScript • Node.js • Fastify • NestJS • AdonisJS • GraphQL
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulioxavier&layout=compact&langs_count=10&theme=dark"/>
+### Frontend
 
-</div>
+React • Next.js • Redux
 
-<div align="center">
+### Databases
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thulioxavier&theme=dark"/>
+PostgreSQL • MySQL • Redis
 
-</div>
+### Infrastructure
+
+Docker • Debian • Google Cloud • Firebase
+
+### Testing
+
+Jest
 
 ---
 
-## ✍️ Latest Articles
+# 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=thulioxavier&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulioxavier&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=thulioxavier&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thulioxavier&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏗 Contribution Graph (3D)
+
+<p align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thulioxavier&theme=github_dark"/>
+
+</p>
+
+---
+
+# 📚 Latest Articles
+
+<p align="center">
 
 <img src="https://github-read-medium-git-main.pahlevikun.vercel.app/latest?limit=4&username=Thulioxavier&theme=dark"/>
 
-</div>
+</p>
 
 ---
 
-## 🌎 Connect With Me
+# 🌎 Connect With Me
 
-<div align="center">
+<p align="center">
 
 <a href="https://www.linkedin.com/in/th%C3%BAlio-xavier-milhomens-8aa874219/">
-<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40"/>
+<img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"/>
 </a>
 
 <a href="https://api.whatsapp.com/send?phone=5562996753127">
-<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40"/>
+<img height="35" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg"/>
 </a>
 
-</div>
+</p>
 
 ---
 
-<div align="center">
+# 👀 Profile Views
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=thulio.thulio"/>
+<p align="center">
+<img src="https://visitor-badge.laobi.icu/badge?page_id=thulioxavier"/>
+</p>
 
-</div>
+---
+
+<p align="center">
+<i>Building products, platforms and developer tools.</i>
+</p>
