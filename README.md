@@ -1,73 +1,114 @@
-<br clear="both">
+<h1 align="center">Thúlio Xavier</h1>
 
+<p align="center">
+Founder • Software Engineer • API Architect
+</p>
 
-###
+<p align="center">
+Building scalable SaaS products, APIs and developer tools.
+</p>
 
-<div>
-<a href="https://github.com/thulioxavier">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulioxavier&layout=compact&langs_count=10&theme=dark"/>
+---
+
+## 🚀 About Me
+
+Software engineer and founder focused on building scalable systems, developer platforms and SaaS products.
+
+Currently working on:
+
+- **Founder of Olhy** — SaaS platform for digital restaurant menus
+- **Founder of Exiby** — Technology company building digital products and solutions
+- **Creator of tiny-tunnel-api** — Lightweight tunneling API to expose local services to the internet
+
+My main interests are:
+
+- Backend architecture
+- API platforms
+- Distributed systems
+- SaaS development
+- Developer tools
+
+---
+
+## 🧩 Products
+
+| Product | Description |
+|--------|-------------|
+| **Olhy** | SaaS platform for digital restaurant menus |
+| **Exiby** | Technology company focused on building digital products |
+| **tiny-tunnel-api** | Open source tunneling API for exposing local services |
+
+---
+
+## 🧠 Tech Stack
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=thulioxavier&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-</div>
-  
-<div>
-  <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=thulioxavier&theme=dark" alt="thulioxavier" /></p>
-</div>
 
-###
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulioxavier&layout=compact&langs_count=10&theme=dark"/>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" width="52" alt="html5 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" width="52" alt="css3 logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" width="52" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" width="52" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40" width="52" alt="adonisjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg" height="40" width="52" alt="nestjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" width="52" alt="nodejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" width="52" alt="graphql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" width="52" alt="jest logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" width="52" alt="android logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" width="52" alt="arduino logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="40" width="52" alt="storybook logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bulma/bulma-plain.svg" height="40" width="52" alt="bulma logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" width="52" alt="cplusplus logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" width="52" alt="debian logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" width="52" alt="firebase logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" width="52" alt="flutter logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="40" width="52" alt="flask logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" width="52" alt="googlecloud logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" width="52" alt="kotlin logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" width="52" alt="mysql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" width="52" alt="postgresql logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" width="52" alt="nextjs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" width="52" alt="redux logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" width="52" alt="redis logo"  />
 </div>
 
-###
+<div align="center">
 
-<br clear="both">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=thulioxavier&theme=dark"/>
 
-<div align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=thulio.thulio&"  />
 </div>
 
-###
+---
 
-<div align="lefy">
-  <img src="https://github-read-medium-git-main.pahlevikun.vercel.app/latest?limit=4&username=Thulioxavier&theme=dark" alt="Layout with last medium posts"  />
+## ✍️ Latest Articles
+
+<div align="center">
+
+<img src="https://github-read-medium-git-main.pahlevikun.vercel.app/latest?limit=4&username=Thulioxavier&theme=dark"/>
+
 </div>
 
-###
+---
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/th%C3%BAlio-xavier-milhomens-8aa874219/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5562996753127" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="whatsapp logo"  />
-  </a>
+## 🌎 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/th%C3%BAlio-xavier-milhomens-8aa874219/">
+<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40"/>
+</a>
+
+<a href="https://api.whatsapp.com/send?phone=5562996753127">
+<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40"/>
+</a>
+
 </div>
 
-###
+---
 
+<div align="center">
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=thulio.thulio"/>
+
+</div>
