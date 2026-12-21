@@ -1,4 +1,4 @@
-<h1 align="center">Thulio Xavier Milhomens</h1>
+<h1 align="center">Thúlio Xavier Milhomens</h1>
 
 <p align="center">
   <strong>Computer scientist · Full-stack engineer · Fundador da <a href="https://olhy.com.br">Olhy</a></strong><br/>
@@ -55,7 +55,7 @@ Na [**Olhy**](https://github.com/olhy-services), abrimos as ferramentas que cons
 ## GitHub em números
 
 <div align="center">
-  <img height="165" alt="Estatísticas do GitHub de Thulio Xavier" src="https://github-readme-stats.vercel.app/api?username=thulioxavier&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&rank_icon=github" />
+  <img height="165" alt="Estatísticas do GitHub de Thúlio Xavier" src="https://github-readme-stats.vercel.app/api?username=thulioxavier&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&rank_icon=github" />
   <img height="165" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thulioxavier&layout=compact&langs_count=8&theme=transparent&hide_border=true&locale=pt-br" />
 </div>
 
