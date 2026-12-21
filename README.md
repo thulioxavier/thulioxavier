@@ -68,9 +68,9 @@ Na [**Olhy**](https://github.com/olhy-services), abrimos as ferramentas que cons
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thulioxavier/thulioxavier/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thulioxavier/thulioxavier/output/snake.svg">
-    <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/thulioxavier/thulioxavier/output/snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thulioxavier/thulioxavier/refs/heads/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thulioxavier/thulioxavier/refs/heads/output/snake.svg">
+    <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/thulioxavier/thulioxavier/refs/heads/output/snake.svg">
   </picture>
 </p>
 
